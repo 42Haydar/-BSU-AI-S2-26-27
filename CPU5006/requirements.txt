@@ -1,0 +1,9 @@
+numpy: Used for math and handling the image arrays (like adding the static noise).
+
+pandas: Used to read and organize the CSV data files.
+
+matplotlib: Used to draw the graph showing the clean vs. noisy clothes.
+
+tensorflow-cpu: The main library used to build and train the neural network 
+
+scikit-learn: Included because it is a standard ML library often used alongside TensorFlow 
